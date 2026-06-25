@@ -1,0 +1,14 @@
+/home/fabi/Escritorio/AreaCalculator/bin/Debug/net9.0/AreaCalculator
+/home/fabi/Escritorio/AreaCalculator/bin/Debug/net9.0/AreaCalculator.deps.json
+/home/fabi/Escritorio/AreaCalculator/bin/Debug/net9.0/AreaCalculator.runtimeconfig.json
+/home/fabi/Escritorio/AreaCalculator/bin/Debug/net9.0/AreaCalculator.dll
+/home/fabi/Escritorio/AreaCalculator/bin/Debug/net9.0/AreaCalculator.pdb
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/AreaCalculator.GeneratedMSBuildEditorConfig.editorconfig
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/AreaCalculator.AssemblyInfoInputs.cache
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/AreaCalculator.AssemblyInfo.cs
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/AreaCalculator.csproj.CoreCompileInputs.cache
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/AreaCalculator.dll
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/refint/AreaCalculator.dll
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/AreaCalculator.pdb
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/AreaCalculator.genruntimeconfig.cache
+/home/fabi/Escritorio/AreaCalculator/obj/Debug/net9.0/ref/AreaCalculator.dll
